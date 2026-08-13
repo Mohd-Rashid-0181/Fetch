@@ -1,0 +1,98 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <section class="search-section">
+            <div class="heading">
+                <span class="github-icon">◉</span>
+                <h1>GitHub Profile Finder</h1>
+                <p>Search for a GitHub user and explore their profile.</p>
+            </div>
+
+            <div class="search-box">
+                <input
+                    class="inputData"
+                    type="text"
+                    placeholder="Enter GitHub username..."
+                >
+                <button class="btn">Generate Profile</button>
+            </div>
+        </section>
+
+
+        <section class="profile-card">
+
+            <div class="profile-top">
+
+                <img
+                    class="avatar"
+                    src="https://avatars.githubusercontent.com/u/583231?v=4"
+                    alt="GitHub User Avatar"
+                >
+
+                <div class="profile-info">
+                    <h2 class="name">John Doe</h2>
+                    <p class="username">@johndoe</p>
+                    <p class="bio">
+                        GitHub developer who loves building cool projects.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="profile-stats">
+
+                <div class="stat1">
+                    <span class="stat-number" id="repo">24</span>
+                    <span class="stat-label">Repositories</span>
+                </div>
+
+                <div class="stat2">
+                    <span class="stat-number" id="folowers">120</span>
+                    <span class="stat-label">Followers</span>
+                </div>
+
+                <div class="stat3">
+                    <span class="stat-number" id="following">80</span>
+                    <span class="stat-label">Following</span>
+                </div>
+
+            </div>
+
+
+            <div class="profile-details">
+
+                <div class="detail">
+                    <span class="detail-icon">📍</span>
+                    <span>New Delhi, India</span>
+                </div>
+
+                <div class="detail">
+                    <span class="detail-icon">🔗</span>
+                    <span>github.com/johndoe</span>
+                </div>
+
+                <div class="detail">
+                    <span class="detail-icon">📅</span>
+                    <span>Joined January 2022</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="fetch.js"></script>
+</body>
+</html>
